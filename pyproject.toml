@@ -4,4 +4,7 @@ version = "0.1.0"
 description = "A lightweight cross-exchange crypto portfolio tracker"
 readme = ""
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "aiohttp==3.13.3",
+    "python-dotenv==1.2.1",
+]
